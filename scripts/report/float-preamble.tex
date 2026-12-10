@@ -1,0 +1,16 @@
+% pandoc-float-here.lua 的前导文件：
+%   - figure[H] 需要 float 包；
+%   - filter 直接输出 \includegraphics，需要 graphicx；
+%   - fancyhdr 提供页眉与页码，页眉默认留空。
+%
+% 需要固定页眉时，把标题写进 \fancyhead[L]（有 title 时 LaTeX 默认页眉会
+% 显示章节名，目录页显示“目录”，所以建议自行固定）。这个文件是项目资产，
+% 各项目按自己的报告标题修改，脚本不读取其中的内容。
+\usepackage{float}
+\usepackage{graphicx}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[L]{}
+\fancyhead[R]{}
+\fancyfoot[C]{\thepage}

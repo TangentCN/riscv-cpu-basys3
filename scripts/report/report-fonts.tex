@@ -1,0 +1,22 @@
+% report-fonts.tex —— PDF 字体设置，由 render_report.ps1 用 -H 引入。
+%
+% 显式指定字体，避免只依赖 ctex 字体集的隐式回退：
+%   - 正文西文 Times New Roman，无衬线西文 Arial；
+%   - 正文中文宋体（粗体走黑体、斜体走楷体），无衬线中文黑体；
+%   - 代码西文 Consolas，中文等宽新宋体。
+% 如果本机缺少某个字体，xelatex 会报 "font not found"，按需替换即可。
+
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+
+\setCJKmainfont{SimSun}[BoldFont=SimHei, ItalicFont=KaiTi]
+\setCJKsansfont{SimHei}
+\setCJKmonofont{NSimSun}
+
+% Scale 让代码相对正文略小，接近 HTML 主题里 code 的 0.85em。
+\setmonofont{Consolas}[Scale=0.95]
+
+% pandoc 默认用 snugshade（底色只包住最长一行）；换成整行宽的 shaded，
+% 与 HTML 主题里代码块的观感一致。本文件在 pandoc 的高亮宏之后引入，
+% 因此可以 \renewenvironment 覆盖。
+\renewenvironment{Shaded}{\begin{shaded}}{\end{shaded}}

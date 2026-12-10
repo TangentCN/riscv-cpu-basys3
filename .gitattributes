@@ -1,0 +1,48 @@
+# 默认：文本按 LF 入库/检出；Windows 脚本单独用 CRLF。
+* text=auto eol=lf
+
+# Windows 脚本
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 源码/脚本/文档
+*.v       text eol=lf
+*.sv      text eol=lf
+*.vh      text eol=lf
+*.tcl     text eol=lf
+*.xdc     text eol=lf
+*.xci     text eol=lf
+*.xpr     text eol=lf
+*.s       text eol=lf
+*.S       text eol=lf
+*.ld      text eol=lf
+*.c       text eol=lf
+*.h       text eol=lf
+*.py      text eol=lf
+*.md      text eol=lf
+*.json    text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.hex     text eol=lf
+*.coe     text eol=lf
+*.map     text eol=lf
+*.txt     text eol=lf
+
+# 二进制
+*.pdf     binary
+*.bit     binary
+*.dcp     binary
+*.wdb     binary
+*.wcfg    binary
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.bmp     binary
+*.zip     binary
+*.7z      binary
+*.rar     binary
+*.bin     binary
+*.elf     binary
+*.o       binary

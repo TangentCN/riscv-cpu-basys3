@@ -1,0 +1,751 @@
+<svg  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:s="https://github.com/nturley/netlistsvg"
+  width="800" height="300">
+  <s:properties>
+    <s:layoutEngine
+      org.eclipse.elk.layered.spacing.nodeNodeBetweenLayers="35"
+      org.eclipse.elk.spacing.nodeNode= "35"
+      org.eclipse.elk.layered.layering.strategy= "LONGEST_PATH"
+    />
+    <s:low_priority_alias val="$dff" />
+  </s:properties>
+<style>
+svg {
+  stroke:#000;
+  fill:none;
+}
+text {
+  fill:#000;
+  stroke:none;
+  font-size:10px;
+  font-weight: bold;
+  font-family: "Courier New", monospace;
+}
+.nodelabel {
+  text-anchor: middle;
+}
+.inputPortLabel {
+  text-anchor: end;
+}
+.splitjoinBody {
+  fill:#000;
+}
+</style>
+  <g s:type="mux" transform="translate(50, 50)" s:width="20" s:height="40">
+    <s:alias val="$pmux"/>
+    <s:alias val="$mux"/>
+    <s:alias val="$_MUX_"/>
+
+    <path d="M0,0 L20,10 L20,30 L0,40 Z" class="$cell_id"/>
+
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="0" s:y="30" s:pid="B"/>
+    <g s:x="10" s:y="35" s:pid="S"/>
+    <g s:x="20" s:y="20" s:pid="Y"/>
+  </g>
+
+  <!-- and -->
+  <g s:type="and" transform="translate(150,50)" s:width="30" s:height="25">
+    <s:alias val="$and"/>
+    <s:alias val="$logic_and"/>
+    <s:alias val="$_AND_"/>
+
+    <path d="M0,0 L0,25 L15,25 A15 12.5 0 0 0 15,0 Z" class="$cell_id"/>
+
+    <g s:x="0" s:y="5" s:pid="A"/>
+    <g s:x="0" s:y="20" s:pid="B"/>
+    <g s:x="30" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="nand" transform="translate(150,100)" s:width="30" s:height="25">
+    <s:alias val="$nand"/>
+    <s:alias val="$logic_nand"/>
+    <s:alias val="$_NAND_"/>
+    <s:alias val="$_ANDNOT_"/>
+
+    <path d="M0,0 L0,25 L15,25 A15 12.5 0 0 0 15,0 Z" class="$cell_id"/>
+    <circle cx="34" cy="12.5" r="3" class="$cell_id"/>
+
+    <g s:x="0" s:y="5" s:pid="A"/>
+    <g s:x="0" s:y="20" s:pid="B"/>
+    <g s:x="36" s:y="12.5" s:pid="Y"/>
+  </g>
+
+  <!-- or -->
+  <g s:type="or" transform="translate(250,50)" s:width="30" s:height="25">
+    <s:alias val="$or"/>
+    <s:alias val="$logic_or"/>
+    <s:alias val="$_OR_"/>
+
+    <path d="M0,25 L0,25 L15,25 A15 12.5 0 0 0 15,0 L0,0" class="$cell_id"/>
+    <path d="M0,0 A30 25 0 0 1 0,25" class="$cell_id"/>
+
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="30" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="reduce_nor" transform="translate(250, 100)" s:width="33" s:height="25">
+    <s:alias val="$nor"/>
+    <s:alias val="$reduce_nor"/>
+    <s:alias val="$_NOR_"/>
+    <s:alias val="$_ORNOT_"/>
+
+    <path d="M0,25 L0,25 L15,25 A15 12.5 0 0 0 15,0 L0,0" class="$cell_id"/>
+    <path d="M0,0 A30 25 0 0 1 0,25" class="$cell_id"/>
+    <circle cx="34" cy="12.5" r="3" class="$cell_id"/>
+
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="36" s:y="12.5" s:pid="Y"/>
+  </g>
+
+  <!--xor -->
+  <g s:type="reduce_xor" transform="translate(350, 50)" s:width="33" s:height="25">
+    <s:alias val="$xor"/>
+    <s:alias val="$reduce_xor"/>
+    <s:alias val="$_XOR_"/>
+
+    <path d="M3,0 A30 25 0 0 1 3,25 A30 25 0 0 0 33,12.5 A30 25 0 0 0 3,0" class="$cell_id"/>
+    <path d="M0,0 A30 25 0 0 1 0,25" class="$cell_id"/>
+
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="33" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="reduce_nxor" transform="translate(350, 100)" s:width="33" s:height="25">
+    <s:alias val="$xnor"/>
+    <s:alias val="$reduce_xnor"/>
+    <s:alias val="$_XNOR_"/>
+
+    <path d="M3,0 A30 25 0 0 1 3,25 A30 25 0 0 0 33,12.5 A30 25 0 0 0 3,0" class="$cell_id"/>
+    <path d="M0,0 A30 25 0 0 1 0,25" class="$cell_id"/>
+    <circle cx="35" cy="12.5" r="3" class="$cell_id"/>
+
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="38" s:y="12.5" s:pid="Y"/>
+  </g>
+
+  <!--buffer -->
+  <g s:type="not" transform="translate(450,100)" s:width="30" s:height="20">
+    <s:alias val="$_NOT_"/>
+    <s:alias val="$not"/>
+    <s:alias val="$logic_not"/>
+
+    <path d="M0,0 L0,20 L20,10 Z" class="$cell_id"/>
+    <circle cx="23" cy="10" r="3" class="$cell_id"/>
+
+    <g s:x="0" s:y="10" s:pid="A"/>
+    <g s:x="25" s:y="10" s:pid="Y"/>
+  </g>
+
+  <g s:type="add" transform="translate(50, 150)" s:width="25" s:height="25">
+    <s:alias val="$add"/>
+
+    <circle r="12.5" cx="12.5" cy="12.5" class="$cell_id"/>
+    <line x1="7.5" x2="17.5" y1="12.5" y2="12.5" class="$cell_id"/>
+    <line x1="12.5" x2="12.5" y1="7.5" y2="17.5" class="$cell_id"/>
+
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+
+  <g s:type="sub" transform="translate(150,150)" s:width="25" s:height="25">
+    <s:alias val="$sub"/>
+
+    <circle r="12.5" cx="12.5" cy="12.5" class="$cell_id"/>
+    <line x1="7.5" x2="17.5" y1="12.5" y2="12.5" class="$cell_id"/>
+
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+  <g s:type="eq" transform="translate(250,150)" s:width="25" s:height="25">
+    <s:alias val="$eq"/>
+
+    <circle r="12.5" cx="12.5" cy="12.5" class="$cell_id"/>
+    <line x1="7.5" x2="17.5" y1="10" y2="10" class="$cell_id"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="15" class="$cell_id"/>
+
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+
+  <g s:type="dff" transform="translate(350,150)" s:width="30" s:height="40">
+    <s:alias val="$dff"/>
+    <s:alias val="$_DFF_"/>
+    <s:alias val="$_DFF_P_"/>
+
+    <rect width="30" height="40" x="0" y="0" class="$cell_id"/>
+    <path d="M0,35 L5,30 L0,25" class="$cell_id"/>
+
+    <g s:x="30" s:y="10" s:pid="Q"/>
+    <g s:x="0" s:y="30" s:pid="CLK"/>
+    <g s:x="0" s:y="30" s:pid="C"/>
+    <g s:x="0" s:y="10" s:pid="D"/>
+  </g>
+
+  <g s:type="dffn" transform="translate(450,150)" s:width="30" s:height="40">
+    <s:alias val="$_DFF_N_"/>
+
+    <rect width="30" height="40" x="0" y="0" class="$cell_id"/>
+    <path d="M0,35 L5,30 L0,25" class="$cell_id"/>
+    <circle cx="-3" cy="30" r="3" class="$cell_id"/>
+
+    <g s:x="30" s:y="10" s:pid="Q"/>
+    <g s:x="-6" s:y="30" s:pid="CLK"/>
+    <g s:x="-6" s:y="30" s:pid="C"/>
+    <g s:x="0" s:y="10" s:pid="D"/>
+  </g>
+
+  <!-- DFF with enable -->
+  <g s:type="dffe" transform="translate(550,150)" s:width="40" s:height="50">
+    <s:alias val="$_DFFE_PP_"/>
+    <s:alias val="$_DFFE_PN_"/>
+    <s:alias val="$_DFFE_NP_"/>
+    <s:alias val="$_DFFE_NN_"/>
+
+    <text x="20" y="-4" class="nodelabel">DFFE</text>
+    <rect width="40" height="50" x="0" y="0" class="$cell_id"/>
+    <path d="M0,45 L5,40 L0,35" class="$cell_id"/>
+
+    <g s:x="40" s:y="16" s:pid="Q"/>
+    <g s:x="0" s:y="10" s:pid="D"/>
+    <g s:x="0" s:y="25" s:pid="E"/>
+    <g s:x="0" s:y="40" s:pid="C"/>
+    <g s:x="0" s:y="40" s:pid="CLK"/>
+  </g>
+
+  <!-- synchronous DFF with reset -->
+  <g s:type="sdff" transform="translate(650,150)" s:width="40" s:height="55">
+    <s:alias val="$_SDFF_PP0_"/>
+    <s:alias val="$_SDFF_PP1_"/>
+    <s:alias val="$_SDFF_PN0_"/>
+    <s:alias val="$_SDFF_PN1_"/>
+    <s:alias val="$_SDFF_NP0_"/>
+    <s:alias val="$_SDFF_NP1_"/>
+    <s:alias val="$_SDFF_NN0_"/>
+    <s:alias val="$_SDFF_NN1_"/>
+
+    <text x="20" y="-4" class="nodelabel">SDFF</text>
+    <rect width="40" height="55" x="0" y="0" class="$cell_id"/>
+    <path d="M0,50 L5,45 L0,40" class="$cell_id"/>
+
+    <g s:x="40" s:y="18" s:pid="Q"/>
+    <g s:x="0" s:y="8" s:pid="D"/>
+    <g s:x="0" s:y="28" s:pid="R"/>
+    <g s:x="0" s:y="45" s:pid="C"/>
+    <g s:x="0" s:y="45" s:pid="CLK"/>
+  </g>
+
+  <!-- synchronous DFF with reset and enable -->
+  <g s:type="sdffe" transform="translate(750,150)" s:width="40" s:height="60">
+    <s:alias val="$_SDFFE_PP0P_"/>
+    <s:alias val="$_SDFFE_PP0N_"/>
+    <s:alias val="$_SDFFE_PP1P_"/>
+    <s:alias val="$_SDFFE_PP1N_"/>
+    <s:alias val="$_SDFFE_PN0P_"/>
+    <s:alias val="$_SDFFE_PN0N_"/>
+    <s:alias val="$_SDFFE_PN1P_"/>
+    <s:alias val="$_SDFFE_PN1N_"/>
+    <s:alias val="$_SDFFE_NP0P_"/>
+    <s:alias val="$_SDFFE_NP0N_"/>
+    <s:alias val="$_SDFFE_NP1P_"/>
+    <s:alias val="$_SDFFE_NP1N_"/>
+    <s:alias val="$_SDFFE_NN0P_"/>
+    <s:alias val="$_SDFFE_NN0N_"/>
+    <s:alias val="$_SDFFE_NN1P_"/>
+    <s:alias val="$_SDFFE_NN1N_"/>
+
+    <text x="20" y="-4" class="nodelabel">SDFFE</text>
+    <rect width="40" height="60" x="0" y="0" class="$cell_id"/>
+    <path d="M0,55 L5,50 L0,45" class="$cell_id"/>
+
+    <g s:x="40" s:y="18" s:pid="Q"/>
+    <g s:x="0" s:y="8" s:pid="D"/>
+    <g s:x="0" s:y="22" s:pid="E"/>
+    <g s:x="0" s:y="36" s:pid="R"/>
+    <g s:x="0" s:y="50" s:pid="C"/>
+    <g s:x="0" s:y="50" s:pid="CLK"/>
+  </g>
+
+  <g s:type="lt" transform="translate(50,200)" s:width="25" s:height="25">
+    <s:alias val="$lt"/>
+
+    <circle r="12.5" cx="12.5" cy="12.5" class="$cell_id"/>
+    <line x1="7.5" x2="17.5" y1="12.5" y2="7.5" class="$cell_id"/>
+    <line x1="7.5" x2="17.5" y1="12.5" y2="17.5" class="$cell_id"/>
+
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+
+  <g s:type="le" transform="translate(150,200)" s:width="25" s:height="25">
+    <s:alias val="$le"/>
+
+    <circle r="12.5" cx="12.5" cy="12.5" class="$cell_id"/>
+    <line x1="7.5" x2="17.5" y1="12.5" y2="7.5" class="$cell_id"/>
+    <line x1="7.5" x2="17.5" y1="12.5" y2="17.5" class="$cell_id"/>
+    <line x1="7.5" x2="17.5" y1="15" y2="20" class="$cell_id"/>
+
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+
+  <g s:type="ge" transform="translate(250,200)" s:width="25" s:height="25">
+    <s:alias val="$ge"/>
+
+    <circle r="12.5" cx="12.5" cy="12.5" class="$cell_id"/>
+    <line x1="7.5" x2="17.5" y1="7.5" y2="12.5" class="$cell_id"/>
+    <line x1="7.5" x2="17.5" y1="17.5" y2="12.5" class="$cell_id"/>
+    <line x1="7.5" x2="17.5" y1="20" y2="15" class="$cell_id"/>
+
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+
+  <g s:type="gt" transform="translate(350,200)" s:width="25" s:height="25">
+    <s:alias val="$gt"/>
+
+    <circle r="12.5" cx="12.5" cy="12.5" class="$cell_id"/>
+    <line x1="7.5" x2="17.5" y1="7.5" y2="12.5" class="$cell_id"/>
+    <line x1="7.5" x2="17.5" y1="17.5" y2="12.5" class="$cell_id"/>
+
+    <g s:x="3" s:y="5" s:pid="A"/>
+    <g s:x="3" s:y="20" s:pid="B"/>
+    <g s:x="25" s:y="12.5" s:pid="Y"/>
+  </g>
+
+  <g s:type="inputExt" transform="translate(50,250)" s:width="30" s:height="20">
+    <text x="15" y="-4" class="nodelabel $cell_id" s:attribute="ref">input</text>
+    <s:alias val="$_inputExt_"/>
+    <path d="M0,0 L0,20 L15,20 L30,10 L15,0 Z" class="$cell_id"/>
+    <g s:x="28" s:y="10" s:pid="Y"/>
+  </g>
+
+  <g s:type="constant" transform="translate(150,250)" s:width="30" s:height="20">
+    <text x="15" y="-4" class="nodelabel $cell_id" s:attribute="ref">constant</text>
+
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="$cell_id"/>
+
+    <g s:x="30" s:y="10" s:pid="Y"/>
+  </g>
+
+  <g s:type="outputExt" transform="translate(250,250)" s:width="30" s:height="20">
+    <text x="15" y="-4" class="nodelabel $cell_id" s:attribute="ref">output</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="$cell_id"/>
+
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+
+  <g s:type="split" transform="translate(350,250)" s:width="5" s:height="40">
+    <rect width="5" height="40" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_split_"/>
+
+    <g s:x="0" s:y="20" s:pid="in"/>
+    <g transform="translate(5, 10)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">hi:lo</text>
+    </g>
+    <g transform="translate(5, 30)" s:x="4" s:y="30" s:pid="out1">
+      <text x="5" y="-4">hi:lo</text>
+    </g>
+  </g>
+
+  <g s:type="join" transform="translate(450,250)" s:width="4" s:height="40">
+    <rect width="5" height="40" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_join_"/>
+    <g s:x="5" s:y="20"  s:pid="out"/>
+    <g transform="translate(0, 10)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">hi:lo</text>
+    </g>
+    <g transform="translate(0, 30)" s:x="0" s:y="30" s:pid="in1">
+      <text x="-3" y="-4" class="inputPortLabel">hi:lo</text>
+    </g>
+  </g>
+
+  <g s:type="generic" transform="translate(550,250)" s:width="30" s:height="40">
+    <text x="15" y="-4" class="nodelabel $cell_id" s:attribute="ref">generic</text>
+    <rect width="30" height="40" s:generic="body" class="$cell_id"/>
+
+    <g transform="translate(30, 10)" s:x="30" s:y="10" s:pid="out0">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="$cell_id">out0</text>
+    </g>
+    <g transform="translate(30, 30)" s:x="30" s:y="30" s:pid="out1">
+      <text x="5" y="-4" style="fill:#000;stroke:none" class="$cell_id">out1</text>
+    </g>
+    <g transform="translate(0, 10)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel $cell_id">in0</text>
+    </g>
+    <g transform="translate(0, 30)" s:x="0" s:y="30" s:pid="in1">
+      <text x="-3" y="-4" class="inputPortLabel $cell_id">in1</text>
+    </g>
+  </g>
+
+<!-- ============================================================
+     Xilinx 7-series primitives.
+     s:position="top" marks inputs, "bottom" marks outputs
+     (netlistsvg 用它区分 driver / rider, 与引脚在画布上的左右位置无关).
+     ============================================================ -->
+
+  <!-- LUT1 .. LUT6 -->
+  <g s:type="lut1" s:width="50" s:height="30">
+    <s:alias val="LUT1"/>
+    <text x="25" y="-4" class="nodelabel">LUT1</text>
+    <rect width="50" height="30" class="$cell_id"/>
+    <g s:x="0" s:y="15" s:pid="I0" s:position="top"/>
+    <text x="4" y="18" style="font-size:8px">I0</text>
+    <g s:x="50" s:y="15" s:pid="O" s:position="bottom"/>
+    <text x="46" y="18" style="text-anchor:end;font-size:8px">O</text>
+  </g>
+
+  <g s:type="lut2" s:width="50" s:height="45">
+    <s:alias val="LUT2"/>
+    <text x="25" y="-4" class="nodelabel">LUT2</text>
+    <rect width="50" height="45" class="$cell_id"/>
+    <g s:x="0" s:y="15" s:pid="I0" s:position="top"/>
+    <text x="4" y="18" style="font-size:8px">I0</text>
+    <g s:x="0" s:y="30" s:pid="I1" s:position="top"/>
+    <text x="4" y="33" style="font-size:8px">I1</text>
+    <g s:x="50" s:y="22" s:pid="O" s:position="bottom"/>
+    <text x="46" y="25" style="text-anchor:end;font-size:8px">O</text>
+  </g>
+
+  <g s:type="lut3" s:width="50" s:height="60">
+    <s:alias val="LUT3"/>
+    <text x="25" y="-4" class="nodelabel">LUT3</text>
+    <rect width="50" height="60" class="$cell_id"/>
+    <g s:x="0" s:y="15" s:pid="I0" s:position="top"/>
+    <text x="4" y="18" style="font-size:8px">I0</text>
+    <g s:x="0" s:y="30" s:pid="I1" s:position="top"/>
+    <text x="4" y="33" style="font-size:8px">I1</text>
+    <g s:x="0" s:y="45" s:pid="I2" s:position="top"/>
+    <text x="4" y="48" style="font-size:8px">I2</text>
+    <g s:x="50" s:y="30" s:pid="O" s:position="bottom"/>
+    <text x="46" y="33" style="text-anchor:end;font-size:8px">O</text>
+  </g>
+
+  <g s:type="lut4" s:width="50" s:height="75">
+    <s:alias val="LUT4"/>
+    <text x="25" y="-4" class="nodelabel">LUT4</text>
+    <rect width="50" height="75" class="$cell_id"/>
+    <g s:x="0" s:y="15" s:pid="I0" s:position="top"/>
+    <text x="4" y="18" style="font-size:8px">I0</text>
+    <g s:x="0" s:y="30" s:pid="I1" s:position="top"/>
+    <text x="4" y="33" style="font-size:8px">I1</text>
+    <g s:x="0" s:y="45" s:pid="I2" s:position="top"/>
+    <text x="4" y="48" style="font-size:8px">I2</text>
+    <g s:x="0" s:y="60" s:pid="I3" s:position="top"/>
+    <text x="4" y="63" style="font-size:8px">I3</text>
+    <g s:x="50" s:y="37" s:pid="O" s:position="bottom"/>
+    <text x="46" y="40" style="text-anchor:end;font-size:8px">O</text>
+  </g>
+
+  <g s:type="lut5" s:width="50" s:height="90">
+    <s:alias val="LUT5"/>
+    <text x="25" y="-4" class="nodelabel">LUT5</text>
+    <rect width="50" height="90" class="$cell_id"/>
+    <g s:x="0" s:y="15" s:pid="I0" s:position="top"/>
+    <text x="4" y="18" style="font-size:8px">I0</text>
+    <g s:x="0" s:y="30" s:pid="I1" s:position="top"/>
+    <text x="4" y="33" style="font-size:8px">I1</text>
+    <g s:x="0" s:y="45" s:pid="I2" s:position="top"/>
+    <text x="4" y="48" style="font-size:8px">I2</text>
+    <g s:x="0" s:y="60" s:pid="I3" s:position="top"/>
+    <text x="4" y="63" style="font-size:8px">I3</text>
+    <g s:x="0" s:y="75" s:pid="I4" s:position="top"/>
+    <text x="4" y="78" style="font-size:8px">I4</text>
+    <g s:x="50" s:y="45" s:pid="O" s:position="bottom"/>
+    <text x="46" y="48" style="text-anchor:end;font-size:8px">O</text>
+  </g>
+
+  <g s:type="lut6" s:width="50" s:height="105">
+    <s:alias val="LUT6"/>
+    <text x="25" y="-4" class="nodelabel">LUT6</text>
+    <rect width="50" height="105" class="$cell_id"/>
+    <g s:x="0" s:y="15" s:pid="I0" s:position="top"/>
+    <text x="4" y="18" style="font-size:8px">I0</text>
+    <g s:x="0" s:y="30" s:pid="I1" s:position="top"/>
+    <text x="4" y="33" style="font-size:8px">I1</text>
+    <g s:x="0" s:y="45" s:pid="I2" s:position="top"/>
+    <text x="4" y="48" style="font-size:8px">I2</text>
+    <g s:x="0" s:y="60" s:pid="I3" s:position="top"/>
+    <text x="4" y="63" style="font-size:8px">I3</text>
+    <g s:x="0" s:y="75" s:pid="I4" s:position="top"/>
+    <text x="4" y="78" style="font-size:8px">I4</text>
+    <g s:x="0" s:y="90" s:pid="I5" s:position="top"/>
+    <text x="4" y="93" style="font-size:8px">I5</text>
+    <g s:x="50" s:y="52" s:pid="O" s:position="bottom"/>
+    <text x="46" y="55" style="text-anchor:end;font-size:8px">O</text>
+  </g>
+
+  <g s:type="lut6_2" s:width="50" s:height="105">
+    <s:alias val="LUT6_2"/>
+    <text x="25" y="-4" class="nodelabel">LUT6_2</text>
+    <rect width="50" height="105" class="$cell_id"/>
+    <g s:x="0" s:y="15" s:pid="I0" s:position="top"/>
+    <text x="4" y="18" style="font-size:8px">I0</text>
+    <g s:x="0" s:y="30" s:pid="I1" s:position="top"/>
+    <text x="4" y="33" style="font-size:8px">I1</text>
+    <g s:x="0" s:y="45" s:pid="I2" s:position="top"/>
+    <text x="4" y="48" style="font-size:8px">I2</text>
+    <g s:x="0" s:y="60" s:pid="I3" s:position="top"/>
+    <text x="4" y="63" style="font-size:8px">I3</text>
+    <g s:x="0" s:y="75" s:pid="I4" s:position="top"/>
+    <text x="4" y="78" style="font-size:8px">I4</text>
+    <g s:x="0" s:y="90" s:pid="I5" s:position="top"/>
+    <text x="4" y="93" style="font-size:8px">I5</text>
+    <g s:x="50" s:y="40" s:pid="O5" s:position="bottom"/>
+    <text x="46" y="43" style="text-anchor:end;font-size:8px">O5</text>
+    <g s:x="50" s:y="70" s:pid="O6" s:position="bottom"/>
+    <text x="46" y="73" style="text-anchor:end;font-size:8px">O6</text>
+  </g>
+
+  <!-- Flip-flops: D / CE / C / (R|CLR|PRE|S) -> Q -->
+  <g s:type="fdre" s:width="50" s:height="80">
+    <s:alias val="FDRE"/>
+    <text x="25" y="-4" class="nodelabel">FDRE</text>
+    <rect width="50" height="80" class="$cell_id"/>
+    <path d="M0,60 L7,55 L0,50" class="$cell_id"/>
+    <g s:x="0" s:y="12" s:pid="D" s:position="top"/>
+    <text x="4" y="15" style="font-size:8px">D</text>
+    <g s:x="0" s:y="30" s:pid="CE" s:position="top"/>
+    <text x="4" y="33" style="font-size:8px">CE</text>
+    <g s:x="0" s:y="55" s:pid="C" s:position="top"/>
+    <text x="4" y="58" style="font-size:8px">C</text>
+    <g s:x="0" s:y="73" s:pid="R" s:position="top"/>
+    <text x="4" y="76" style="font-size:8px">R</text>
+    <g s:x="50" s:y="40" s:pid="Q" s:position="bottom"/>
+    <text x="46" y="43" style="text-anchor:end;font-size:8px">Q</text>
+  </g>
+
+  <g s:type="fdce" s:width="50" s:height="80">
+    <s:alias val="FDCE"/>
+    <text x="25" y="-4" class="nodelabel">FDCE</text>
+    <rect width="50" height="80" class="$cell_id"/>
+    <path d="M0,60 L7,55 L0,50" class="$cell_id"/>
+    <g s:x="0" s:y="12" s:pid="D" s:position="top"/>
+    <text x="4" y="15" style="font-size:8px">D</text>
+    <g s:x="0" s:y="30" s:pid="CE" s:position="top"/>
+    <text x="4" y="33" style="font-size:8px">CE</text>
+    <g s:x="0" s:y="55" s:pid="C" s:position="top"/>
+    <text x="4" y="58" style="font-size:8px">C</text>
+    <g s:x="0" s:y="73" s:pid="CLR" s:position="top"/>
+    <text x="4" y="76" style="font-size:8px">CLR</text>
+    <g s:x="50" s:y="40" s:pid="Q" s:position="bottom"/>
+    <text x="46" y="43" style="text-anchor:end;font-size:8px">Q</text>
+  </g>
+
+  <g s:type="fdpe" s:width="50" s:height="80">
+    <s:alias val="FDPE"/>
+    <text x="25" y="-4" class="nodelabel">FDPE</text>
+    <rect width="50" height="80" class="$cell_id"/>
+    <path d="M0,60 L7,55 L0,50" class="$cell_id"/>
+    <g s:x="0" s:y="12" s:pid="D" s:position="top"/>
+    <text x="4" y="15" style="font-size:8px">D</text>
+    <g s:x="0" s:y="30" s:pid="CE" s:position="top"/>
+    <text x="4" y="33" style="font-size:8px">CE</text>
+    <g s:x="0" s:y="55" s:pid="C" s:position="top"/>
+    <text x="4" y="58" style="font-size:8px">C</text>
+    <g s:x="0" s:y="73" s:pid="PRE" s:position="top"/>
+    <text x="4" y="76" style="font-size:8px">PRE</text>
+    <g s:x="50" s:y="40" s:pid="Q" s:position="bottom"/>
+    <text x="46" y="43" style="text-anchor:end;font-size:8px">Q</text>
+  </g>
+
+  <g s:type="fdse" s:width="50" s:height="80">
+    <s:alias val="FDSE"/>
+    <text x="25" y="-4" class="nodelabel">FDSE</text>
+    <rect width="50" height="80" class="$cell_id"/>
+    <path d="M0,60 L7,55 L0,50" class="$cell_id"/>
+    <g s:x="0" s:y="12" s:pid="D" s:position="top"/>
+    <text x="4" y="15" style="font-size:8px">D</text>
+    <g s:x="0" s:y="30" s:pid="CE" s:position="top"/>
+    <text x="4" y="33" style="font-size:8px">CE</text>
+    <g s:x="0" s:y="55" s:pid="C" s:position="top"/>
+    <text x="4" y="58" style="font-size:8px">C</text>
+    <g s:x="0" s:y="73" s:pid="S" s:position="top"/>
+    <text x="4" y="76" style="font-size:8px">S</text>
+    <g s:x="50" s:y="40" s:pid="Q" s:position="bottom"/>
+    <text x="46" y="43" style="text-anchor:end;font-size:8px">Q</text>
+  </g>
+
+  <!-- I/O and clock buffers -->
+  <g s:type="ibuf" s:width="45" s:height="35">
+    <s:alias val="IBUF"/>
+    <s:alias val="IBUFG"/>
+    <text x="22" y="-4" class="nodelabel">IBUF</text>
+    <rect width="45" height="35" class="$cell_id"/>
+    <g s:x="0" s:y="17" s:pid="I" s:position="top"/>
+    <text x="4" y="20" style="font-size:8px">I</text>
+    <g s:x="45" s:y="17" s:pid="O" s:position="bottom"/>
+    <text x="41" y="20" style="text-anchor:end;font-size:8px">O</text>
+  </g>
+
+  <g s:type="obuf" s:width="45" s:height="35">
+    <s:alias val="OBUF"/>
+    <text x="22" y="-4" class="nodelabel">OBUF</text>
+    <rect width="45" height="35" class="$cell_id"/>
+    <g s:x="0" s:y="17" s:pid="I" s:position="top"/>
+    <text x="4" y="20" style="font-size:8px">I</text>
+    <g s:x="45" s:y="17" s:pid="O" s:position="bottom"/>
+    <text x="41" y="20" style="text-anchor:end;font-size:8px">O</text>
+  </g>
+
+  <g s:type="obuft" s:width="45" s:height="50">
+    <s:alias val="OBUFT"/>
+    <text x="22" y="-4" class="nodelabel">OBUFT</text>
+    <rect width="45" height="50" class="$cell_id"/>
+    <g s:x="0" s:y="15" s:pid="I" s:position="top"/>
+    <text x="4" y="18" style="font-size:8px">I</text>
+    <g s:x="0" s:y="35" s:pid="T" s:position="top"/>
+    <text x="4" y="38" style="font-size:8px">T</text>
+    <g s:x="45" s:y="20" s:pid="O" s:position="bottom"/>
+    <text x="41" y="23" style="text-anchor:end;font-size:8px">O</text>
+  </g>
+
+  <g s:type="iobuf" s:width="55" s:height="55">
+    <s:alias val="IOBUF"/>
+    <text x="27" y="-4" class="nodelabel">IOBUF</text>
+    <rect width="55" height="55" class="$cell_id"/>
+    <g s:x="0" s:y="12" s:pid="IO" s:position="top"/>
+    <text x="4" y="15" style="font-size:8px">IO</text>
+    <g s:x="0" s:y="28" s:pid="I" s:position="top"/>
+    <text x="4" y="31" style="font-size:8px">I</text>
+    <g s:x="0" s:y="44" s:pid="T" s:position="top"/>
+    <text x="4" y="47" style="font-size:8px">T</text>
+    <g s:x="55" s:y="20" s:pid="O" s:position="bottom"/>
+    <text x="51" y="23" style="text-anchor:end;font-size:8px">O</text>
+  </g>
+
+  <g s:type="bufg" s:width="45" s:height="35">
+    <s:alias val="BUFG"/>
+    <s:alias val="BUFH"/>
+    <text x="22" y="-4" class="nodelabel">BUFG</text>
+    <rect width="45" height="35" class="$cell_id"/>
+    <g s:x="0" s:y="17" s:pid="I" s:position="top"/>
+    <text x="4" y="20" style="font-size:8px">I</text>
+    <g s:x="45" s:y="17" s:pid="O" s:position="bottom"/>
+    <text x="41" y="20" style="text-anchor:end;font-size:8px">O</text>
+  </g>
+
+  <g s:type="bufgce" s:width="50" s:height="50">
+    <s:alias val="BUFGCE"/>
+    <text x="25" y="-4" class="nodelabel">BUFGCE</text>
+    <rect width="50" height="50" class="$cell_id"/>
+    <g s:x="0" s:y="15" s:pid="I" s:position="top"/>
+    <text x="4" y="18" style="font-size:8px">I</text>
+    <g s:x="0" s:y="35" s:pid="CE" s:position="top"/>
+    <text x="4" y="38" style="font-size:8px">CE</text>
+    <g s:x="50" s:y="20" s:pid="O" s:position="bottom"/>
+    <text x="46" y="23" style="text-anchor:end;font-size:8px">O</text>
+  </g>
+
+  <!-- Carry chain -->
+  <g s:type="carry4" s:width="60" s:height="110">
+    <s:alias val="CARRY4"/>
+    <text x="30" y="-4" class="nodelabel">CARRY4</text>
+    <rect width="60" height="110" class="$cell_id"/>
+    <g s:x="0" s:y="15" s:pid="CI" s:position="top"/>
+    <text x="4" y="18" style="font-size:8px">CI</text>
+    <g s:x="0" s:y="32" s:pid="CYINIT" s:position="top"/>
+    <text x="4" y="35" style="font-size:8px">CYINIT</text>
+    <g s:x="0" s:y="55" s:pid="DI" s:position="top"/>
+    <text x="4" y="58" style="font-size:8px">DI</text>
+    <g s:x="0" s:y="85" s:pid="S" s:position="top"/>
+    <text x="4" y="88" style="font-size:8px">S</text>
+    <g s:x="60" s:y="32" s:pid="CO" s:position="bottom"/>
+    <text x="56" y="35" style="text-anchor:end;font-size:8px">CO</text>
+    <g s:x="60" s:y="85" s:pid="O" s:position="bottom"/>
+    <text x="56" y="88" style="text-anchor:end;font-size:8px">O</text>
+  </g>
+
+  <!-- Wide muxes -->
+  <g s:type="muxf7" s:width="45" s:height="55">
+    <s:alias val="MUXF7"/>
+    <s:alias val="MUXF8"/>
+    <text x="22" y="-4" class="nodelabel">MUXF</text>
+    <rect width="45" height="55" class="$cell_id"/>
+    <g s:x="0" s:y="15" s:pid="I0" s:position="top"/>
+    <text x="4" y="18" style="font-size:8px">I0</text>
+    <g s:x="0" s:y="33" s:pid="I1" s:position="top"/>
+    <text x="4" y="36" style="font-size:8px">I1</text>
+    <g s:x="0" s:y="48" s:pid="S" s:position="top"/>
+    <text x="4" y="51" style="font-size:8px">S</text>
+    <g s:x="45" s:y="26" s:pid="O" s:position="bottom"/>
+    <text x="41" y="29" style="text-anchor:end;font-size:8px">O</text>
+  </g>
+
+  <!-- Shift-register LUTs -->
+  <g s:type="srl16e" s:width="55" s:height="100">
+    <s:alias val="SRL16E"/>
+    <text x="27" y="-4" class="nodelabel">SRL16E</text>
+    <rect width="55" height="100" class="$cell_id"/>
+    <g s:x="0" s:y="15" s:pid="D" s:position="top"/>
+    <text x="4" y="18" style="font-size:8px">D</text>
+    <g s:x="0" s:y="30" s:pid="CE" s:position="top"/>
+    <text x="4" y="33" style="font-size:8px">CE</text>
+    <g s:x="0" s:y="48" s:pid="CLK" s:position="top"/>
+    <text x="4" y="51" style="font-size:8px">CLK</text>
+    <g s:x="0" s:y="65" s:pid="A0" s:position="top"/>
+    <text x="4" y="68" style="font-size:8px">A0</text>
+    <g s:x="0" s:y="75" s:pid="A1" s:position="top"/>
+    <text x="4" y="78" style="font-size:8px">A1</text>
+    <g s:x="0" s:y="85" s:pid="A2" s:position="top"/>
+    <text x="4" y="88" style="font-size:8px">A2</text>
+    <g s:x="0" s:y="95" s:pid="A3" s:position="top"/>
+    <text x="4" y="98" style="font-size:8px">A3</text>
+    <g s:x="55" s:y="40" s:pid="Q" s:position="bottom"/>
+    <text x="51" y="43" style="text-anchor:end;font-size:8px">Q</text>
+  </g>
+
+  <g s:type="srlc32e" s:width="55" s:height="120">
+    <s:alias val="SRLC32E"/>
+    <text x="27" y="-4" class="nodelabel">SRLC32E</text>
+    <rect width="55" height="120" class="$cell_id"/>
+    <g s:x="0" s:y="15" s:pid="D" s:position="top"/>
+    <text x="4" y="18" style="font-size:8px">D</text>
+    <g s:x="0" s:y="30" s:pid="CE" s:position="top"/>
+    <text x="4" y="33" style="font-size:8px">CE</text>
+    <g s:x="0" s:y="48" s:pid="CLK" s:position="top"/>
+    <text x="4" y="51" style="font-size:8px">CLK</text>
+    <g s:x="0" s:y="65" s:pid="A0" s:position="top"/>
+    <text x="4" y="68" style="font-size:8px">A0</text>
+    <g s:x="0" s:y="75" s:pid="A1" s:position="top"/>
+    <text x="4" y="78" style="font-size:8px">A1</text>
+    <g s:x="0" s:y="85" s:pid="A2" s:position="top"/>
+    <text x="4" y="88" style="font-size:8px">A2</text>
+    <g s:x="0" s:y="95" s:pid="A3" s:position="top"/>
+    <text x="4" y="98" style="font-size:8px">A3</text>
+    <g s:x="0" s:y="105" s:pid="A4" s:position="top"/>
+    <text x="4" y="108" style="font-size:8px">A4</text>
+    <g s:x="55" s:y="40" s:pid="Q" s:position="bottom"/>
+    <text x="51" y="43" style="text-anchor:end;font-size:8px">Q</text>
+    <g s:x="55" s:y="80" s:pid="Q31" s:position="bottom"/>
+    <text x="51" y="83" style="text-anchor:end;font-size:8px">Q31</text>
+  </g>
+
+  <!-- Tied constants -->
+  <g s:type="gnd" s:width="40" s:height="28">
+    <s:alias val="GND"/>
+    <text x="20" y="-4" class="nodelabel">GND</text>
+    <rect width="40" height="28" class="$cell_id"/>
+    <g s:x="40" s:y="14" s:pid="G" s:position="bottom"/>
+    <text x="36" y="17" style="text-anchor:end;font-size:8px">G</text>
+  </g>
+
+  <g s:type="vcc" s:width="40" s:height="28">
+    <s:alias val="VCC"/>
+    <text x="20" y="-4" class="nodelabel">VCC</text>
+    <rect width="40" height="28" class="$cell_id"/>
+    <g s:x="40" s:y="14" s:pid="P" s:position="bottom"/>
+    <text x="36" y="17" style="text-anchor:end;font-size:8px">P</text>
+  </g>
+
+</svg>

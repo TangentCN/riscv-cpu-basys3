@@ -1,0 +1,113 @@
+
+# ==========================================
+# 1. Our build outputs
+# ==========================================
+/build/
+/sim/
+# 报告源文件(.md)和 CSS 主题要进版本控制;只忽略渲染产物与图片产物。
+/LabReport/*.html
+/LabReport/*.pdf
+/LabReport/.render_*
+/LabReport/resource/image/
+# 旧实验讲义(与 CPU 无关),保留在工作区但不入库
+/LabReport/resource/*.pdf
+/.claude/
+# pack_report.ps1 的交付产物,内容全是拷贝件
+/REPORT/
+# 示例只作本机参考,不纳入版本控制
+/EXAMPLE/
+/REFs/
+# RESTRICTION/ 是项目规格,必须进版本控制(不要忽略)
+
+# ==========================================
+# 2. Vivado session logs and journals
+# Root-level leftovers from Vivado
+# ==========================================
+/*.jou
+/*.log
+/*.str
+/clockInfo.txt
+/dfx_runtime.txt
+/webtalk.*
+/vivado_pid*.str
+/hs_err_pid*.log
+
+# ==========================================
+# 3. Vivado cache and generated directories
+# Useful if a Vivado GUI project is used later
+# ==========================================
+.Xil/
+.cache/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.gen/
+
+# ==========================================
+# 4. Simulation-generated files
+# ==========================================
+/sim/logs/
+/sim/run/
+/sim/temp/
+/sim/waves/
+# 每个 TB 的 log_wave tcl 写在 sim/temp/ 下（整目录上面已忽略）
+xsim.dir/
+*.wdb
+*.wcfg
+*.vcd
+*.fst
+*.saif
+*.tcf
+*.vvp
+
+# ==========================================
+# 5. Generated reports/checkpoints outside build/
+# Only ignore root-level strays
+# ==========================================
+/*.rpt
+/*.dcp
+/*.pb
+
+# ==========================================
+# 6. Temporary files and editor backups
+# ==========================================
+*.tmp
+*.bak
+*.backup
+*~
+*.swp
+*.swo
+
+# ==========================================
+# 7. Python / Node.js local dependencies
+# ==========================================
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+
+# ==========================================
+# 8. IP cores
+# .xci 是 IP 的源（参数都在里面），进版本控制；
+# 同目录下的 .v/.vh/.xdc/.veo/.dcp 等是 generate_target 的派生产物，
+# 每次构建前由 scripts/build/ip.tcl 重新生成。
+# ==========================================
+/src/ip/*/*
+!/src/ip/*/*.xci
+
+# ==========================================
+# 9. CPU toolchain / program build artifacts
+# 生成镜像 src/rtl/program_rom.v、program_ram.v 要入库；
+# 中间产物(ELF/对象/映射/bin)不入库。
+# ==========================================
+/programs/**/build/
+*.elf
+*.o
+*.map
+*.bin
+*.bit
+*.dcp
+.pytest_cache/
+.ruff_cache/
