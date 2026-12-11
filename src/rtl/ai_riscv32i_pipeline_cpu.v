@@ -1,0 +1,2 @@
+module riscv32i_pipeline_cpu;
+endmodule
